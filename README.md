@@ -49,7 +49,7 @@ I build and operate AI-driven research and trading systems end to end: the resea
 
 ## Education
 
-**New Jersey Institute of Technology** — B.S. Financial Technology · *Expected May 2028*
+**New Jersey Institute of Technology** — B.S. Financial Technology
 Albert Dorman Honors College · Dean's Scholar · Full-Ride Merit Scholarship · GPA 3.8
 
 ---
